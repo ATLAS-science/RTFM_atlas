@@ -1,0 +1,22 @@
+# Settings of the RTFM atlas. Read by tools/build_atlas.py.
+id: rtfm
+short: "RTFM"
+name: "Workshop on Red-Hot Topics in Faculty Mentoring"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/RTFM_atlas
+site: https://atlas-science.github.io/RTFM_atlas/
+intro: >-
+  Every circle is a person who took part in RTFM, the Workshop on Red-Hot Topics in Faculty Mentoring:
+  a workshop where young professors learn how to lead a group, to write grants and to choose problems.
+  It met with PLDI in 2024 and with POPL in 2026, where the short name was read as "Read the Faculty Manual".
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://pldi24.sigplan.org/home/rtfm-2024, https://popl26.sigplan.org/home/rtfm-2026).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

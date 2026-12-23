@@ -1,0 +1,22 @@
+# One row per programme item of RTFM. Read by tools/import_items.py.
+year	kind	title	people	source
+2024	session	Organizers		https://pldi24.sigplan.org/home/rtfm-2024
+2024	talk	Organizing committee	Amal Ahmed [organizer]#a/AmalAhmed;Derek Dreyer [organizer]#d/DerekDreyer;Ilya Sergey [organizer]#77/9770	https://pldi24.sigplan.org/home/rtfm-2024
+2024	session	Programme		https://pldi24.sigplan.org/home/rtfm-2024
+2024	talk	On Long-Term Research Problem Selection	Peter Müller#m/PMuller1	https://pldi24.sigplan.org/home/rtfm-2024
+2024	talk	On Doing Interdisciplinary Research	Nate Foster#15/3253	https://pldi24.sigplan.org/home/rtfm-2024
+2024	talk	On Running a Research Group	Işıl Dillig#85/3688	https://pldi24.sigplan.org/home/rtfm-2024
+2024	talk	On Writing Grants	Ranjit Jhala#47/4244	https://pldi24.sigplan.org/home/rtfm-2024
+2024	panel	Promotion and Tenure	Derek Dreyer#d/DerekDreyer;Amal Ahmed#a/AmalAhmed;Justin Hsu#35/10964;Peter Müller#m/PMuller1;Jeremy G. Siek#78/6212	https://pldi24.sigplan.org/home/rtfm-2024
+2024	panel	Recruiting and Supporting Students	Ilya Sergey#77/9770;Lars Birkedal#31/910;Santosh Nagarakatte#57/1735;Sukyoung Ryu#03/2760;Zachary Tatlock#24/2888	https://pldi24.sigplan.org/home/rtfm-2024
+2024	panel	Work-Life Balance, Service, and Teaching	Amal Ahmed#a/AmalAhmed;Benjamin Delaware#08/3478;Sam Lindley#97/4946;Nadia Polikarpova#13/7489;Jan Vitek#v/JanVitek	https://pldi24.sigplan.org/home/rtfm-2024
+2026	session	Organizers		https://popl26.sigplan.org/home/rtfm-2026
+2026	talk	Organizing committee	Amal Ahmed [organizer]#a/AmalAhmed;Derek Dreyer [organizer]#d/DerekDreyer;Ilya Sergey [organizer]#77/9770	https://popl26.sigplan.org/home/rtfm-2026
+2026	session	Programme		https://popl26.sigplan.org/home/rtfm-2026
+2026	talk	On long-term research vision	Peter Sewell#74/185	https://popl26.sigplan.org/home/rtfm-2026
+2026	talk	On transitioning from academia to industry	David Pichardie#37/6728	https://popl26.sigplan.org/home/rtfm-2026
+2026	talk	On building a successful research group	Stephanie Weirich#w/StephanieWeirich	https://popl26.sigplan.org/home/rtfm-2026
+2026	panel	Promotion and tenure	Amal Ahmed#a/AmalAhmed;Lars Birkedal#31/910;Ilya Sergey#77/9770;Nicolas Wu#23/7856;Steve Zdancewic#99/3437;Derek Dreyer#d/DerekDreyer	https://popl26.sigplan.org/home/rtfm-2026
+2026	talk	On grant writing	Suresh Jagannathan#j/SJagannathan	https://popl26.sigplan.org/home/rtfm-2026
+2026	panel	Visibility and Impact	Derek Dreyer#d/DerekDreyer;Xavier Leroy#03/352;Nikhil Swamy#11/5568;Stephanie Weirich#w/StephanieWeirich;Ilya Sergey#77/9770	https://popl26.sigplan.org/home/rtfm-2026
+2026	panel	Work-life balance, service, and teaching	Sebastian Erdweg#69/9170;Robbert Krebbers#96/8576;Azalea Raad#84/9528;Sharon Shoham#92/128;Amal Ahmed#a/AmalAhmed	https://popl26.sigplan.org/home/rtfm-2026

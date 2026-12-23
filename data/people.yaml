@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:amal-ahmed-dblpaxamalahmed, dblp: "a/AmalAhmed"}
+  - {id: name:azalea-raad-dblpiexjfci, dblp: "84/9528"}
+  - {id: name:benjamin-delaware-dblpaixdehi, dblp: "08/3478"}
+  - {id: name:david-pichardie-dblpdhxghci, dblp: "37/6728"}
+  - {id: name:derek-dreyer-dblpdxderekdreyer, dblp: "d/DerekDreyer"}
+  - {id: name:ilya-sergey-dblphhxjhha, dblp: "77/9770"}
+  - {id: name:is-l-dillig-dblpifxdgii, dblp: "85/3688"}
+  - {id: name:jan-vitek-dblpvxjanvitek, dblp: "v/JanVitek"}
+  - {id: name:jeremy-g-siek-dblphixgcbc, dblp: "78/6212"}
+  - {id: name:justin-hsu-dblpdfxbajge, dblp: "35/10964"}
+  - {id: name:lars-birkedal-dblpdbxjba, dblp: "31/910"}
+  - {id: name:nadia-polikarpova-dblpbdxheij, dblp: "13/7489"}
+  - {id: name:nate-foster-dblpbfxdcfd, dblp: "15/3253"}
+  - {id: name:nicolas-wu-dblpcdxhifg, dblp: "23/7856"}
+  - {id: name:nikhil-swamy-dblpbbxffgi, dblp: "11/5568"}
+  - {id: name:peter-muller-dblpmxpmullerb, dblp: "m/PMuller1"}
+  - {id: name:peter-sewell-dblphexbif, dblp: "74/185"}
+  - {id: name:ranjit-jhala-dblpehxecee, dblp: "47/4244"}
+  - {id: name:robbert-krebbers-dblpjgxifhg, dblp: "96/8576"}
+  - {id: name:sam-lindley-dblpjhxejeg, dblp: "97/4946"}
+  - {id: name:santosh-nagarakatte-dblpfhxbhdf, dblp: "57/1735"}
+  - {id: name:sebastian-erdweg-dblpgjxjbha, dblp: "69/9170"}
+  - {id: name:sharon-shoham-dblpjcxbci, dblp: "92/128"}
+  - {id: name:stephanie-weirich-dblpwxstephanieweirich, dblp: "w/StephanieWeirich"}
+  - {id: name:steve-zdancewic-dblpjjxdedh, dblp: "99/3437"}
+  - {id: name:sukyoung-ryu-dblpadxchga, dblp: "03/2760"}
+  - {id: name:suresh-jagannathan-dblpjxsjagannathan, dblp: "j/SJagannathan"}
+  - {id: name:xavier-leroy-dblpadxdfc, dblp: "03/352"}
+  - {id: name:zachary-tatlock-dblpcexciii, dblp: "24/2888"}

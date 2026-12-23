@@ -1,0 +1,21 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,session,Organizers,,,,rtfm2024.txt
+1,2024,talk,Organizing committee,Amal Ahmed (organizer); Derek Dreyer (organizer); Ilya Sergey (organizer),Organizers,,rtfm2024.txt
+1,2024,session,Programme,,,,rtfm2024.txt
+1,2024,talk,On Long-Term Research Problem Selection,Peter Müller,Programme,,rtfm2024.txt
+1,2024,talk,On Doing Interdisciplinary Research,Nate Foster,Programme,,rtfm2024.txt
+1,2024,talk,On Running a Research Group,Işıl Dillig,Programme,,rtfm2024.txt
+1,2024,talk,On Writing Grants,Ranjit Jhala,Programme,,rtfm2024.txt
+1,2024,panel,Promotion and Tenure,Derek Dreyer; Amal Ahmed; Justin Hsu; Peter Müller; Jeremy G. Siek,Programme,,rtfm2024.txt
+1,2024,panel,Recruiting and Supporting Students,Ilya Sergey; Lars Birkedal; Santosh Nagarakatte; Sukyoung Ryu; Zachary Tatlock,Programme,,rtfm2024.txt
+1,2024,panel,"Work-Life Balance, Service, and Teaching",Amal Ahmed; Benjamin Delaware; Sam Lindley; Nadia Polikarpova; Jan Vitek,Programme,,rtfm2024.txt
+2,2026,session,Organizers,,,,rtfm2026.txt
+2,2026,talk,Organizing committee,Amal Ahmed (organizer); Derek Dreyer (organizer); Ilya Sergey (organizer),Organizers,,rtfm2026.txt
+2,2026,session,Programme,,,,rtfm2026.txt
+2,2026,talk,On long-term research vision,Peter Sewell,Programme,,rtfm2026.txt
+2,2026,talk,On transitioning from academia to industry,David Pichardie,Programme,,rtfm2026.txt
+2,2026,talk,On building a successful research group,Stephanie Weirich,Programme,,rtfm2026.txt
+2,2026,panel,Promotion and tenure,Amal Ahmed; Lars Birkedal; Ilya Sergey; Nicolas Wu; Steve Zdancewic; Derek Dreyer,Programme,,rtfm2026.txt
+2,2026,talk,On grant writing,Suresh Jagannathan,Programme,,rtfm2026.txt
+2,2026,panel,Visibility and Impact,Derek Dreyer; Xavier Leroy; Nikhil Swamy; Stephanie Weirich; Ilya Sergey,Programme,,rtfm2026.txt
+2,2026,panel,"Work-life balance, service, and teaching",Sebastian Erdweg; Robbert Krebbers; Azalea Raad; Sharon Shoham; Amal Ahmed,Programme,,rtfm2026.txt
