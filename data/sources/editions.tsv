@@ -1,0 +1,4 @@
+# One row per edition of RTFM. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2024	1	pldi	June 25, 2024	Copenhagen, Denmark	https://pldi24.sigplan.org/home/rtfm-2024
+2	2026	2	popl	January 13, 2026	Rennes, France	https://popl26.sigplan.org/home/rtfm-2026

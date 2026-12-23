@@ -1,0 +1,14 @@
+# RTFM 2026 (2nd RTFM), held with POPL 2026
+# source: https://popl26.sigplan.org/home/rtfm-2026 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Amal Ahmed {Amal Ahmed Dblpaxamalahmed} [organizer]; Derek Dreyer {Derek Dreyer Dblpdxderekdreyer} [organizer]; Ilya Sergey {Ilya Sergey Dblphhxjhha} [organizer]
+@session Programme | 
+@talk On long-term research vision | Peter Sewell {Peter Sewell Dblphexbif}
+@talk On transitioning from academia to industry | David Pichardie {David Pichardie Dblpdhxghci}
+@talk On building a successful research group | Stephanie Weirich {Stephanie Weirich Dblpwxstephanieweirich}
+@panel Promotion and tenure | Amal Ahmed {Amal Ahmed Dblpaxamalahmed}; Lars Birkedal {Lars Birkedal Dblpdbxjba}; Ilya Sergey {Ilya Sergey Dblphhxjhha}; Nicolas Wu {Nicolas Wu Dblpcdxhifg}; Steve Zdancewic {Steve Zdancewic Dblpjjxdedh}; Derek Dreyer {Derek Dreyer Dblpdxderekdreyer}
+@talk On grant writing | Suresh Jagannathan {Suresh Jagannathan Dblpjxsjagannathan}
+@panel Visibility and Impact | Derek Dreyer {Derek Dreyer Dblpdxderekdreyer}; Xavier Leroy {Xavier Leroy Dblpadxdfc}; Nikhil Swamy {Nikhil Swamy Dblpbbxffgi}; Stephanie Weirich {Stephanie Weirich Dblpwxstephanieweirich}; Ilya Sergey {Ilya Sergey Dblphhxjhha}
+@panel Work-life balance, service, and teaching | Sebastian Erdweg {Sebastian Erdweg Dblpgjxjbha}; Robbert Krebbers {Robbert Krebbers Dblpjgxifhg}; Azalea Raad {Azalea Raad Dblpiexjfci}; Sharon Shoham {Sharon Shoham Dblpjcxbci}; Amal Ahmed {Amal Ahmed Dblpaxamalahmed}

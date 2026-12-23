@@ -1,0 +1,14 @@
+# RTFM 2024 (1st RTFM), held with PLDI 2024
+# source: https://pldi24.sigplan.org/home/rtfm-2024 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Amal Ahmed {Amal Ahmed Dblpaxamalahmed} [organizer]; Derek Dreyer {Derek Dreyer Dblpdxderekdreyer} [organizer]; Ilya Sergey {Ilya Sergey Dblphhxjhha} [organizer]
+@session Programme | 
+@talk On Long-Term Research Problem Selection | Peter Müller {Peter Müller Dblpmxpmullerb}
+@talk On Doing Interdisciplinary Research | Nate Foster {Nate Foster Dblpbfxdcfd}
+@talk On Running a Research Group | Işıl Dillig {Işıl Dillig Dblpifxdgii}
+@talk On Writing Grants | Ranjit Jhala {Ranjit Jhala Dblpehxecee}
+@panel Promotion and Tenure | Derek Dreyer {Derek Dreyer Dblpdxderekdreyer}; Amal Ahmed {Amal Ahmed Dblpaxamalahmed}; Justin Hsu {Justin Hsu Dblpdfxbajge}; Peter Müller {Peter Müller Dblpmxpmullerb}; Jeremy G. Siek {Jeremy G. Siek Dblphixgcbc}
+@panel Recruiting and Supporting Students | Ilya Sergey {Ilya Sergey Dblphhxjhha}; Lars Birkedal {Lars Birkedal Dblpdbxjba}; Santosh Nagarakatte {Santosh Nagarakatte Dblpfhxbhdf}; Sukyoung Ryu {Sukyoung Ryu Dblpadxchga}; Zachary Tatlock {Zachary Tatlock Dblpcexciii}
+@panel Work-Life Balance, Service, and Teaching | Amal Ahmed {Amal Ahmed Dblpaxamalahmed}; Benjamin Delaware {Benjamin Delaware Dblpaixdehi}; Sam Lindley {Sam Lindley Dblpjhxejeg}; Nadia Polikarpova {Nadia Polikarpova Dblpbdxheij}; Jan Vitek {Jan Vitek Dblpvxjanvitek}
